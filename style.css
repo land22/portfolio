@@ -1,0 +1,107 @@
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	background-color: #f5f5f5;
+}
+
+h2 {
+	text-align: center;
+	color: #00c9b7;
+}
+
+header {
+	background-color: #111;
+	color: white;
+	display: flex;
+	justify-content: space-between;
+	padding: 15px 40px;
+}
+
+nav a {
+	color: white;
+	margin-left: 15px;
+	text-decoration: none;
+}
+.hero {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	background-color: white;
+	padding: 50px;
+}
+.hero span {
+	color: #00c9b7;
+}
+button {
+	background-color: #00c9b7;
+	color: white;
+	border: none;
+	padding: 10px 15px;
+	cursor: pointer;
+}
+.section  {
+	padding: 50px;
+	background-color: #f5f5f5;
+}
+.apropos-container {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+.apropos-image img {
+	width: 150px;
+	border-radius: 80%;
+	border: #00c9b7 solid 4px;
+}
+.projets-container {
+	display: flex;
+	justify-content: space-around;
+}
+.projet-card {
+	background-color: white;
+	padding: 20px;
+	width: 25%;
+	border-radius: 8px;
+	text-align: center;
+}
+.compentences-container {
+	display: flex;
+	justify-content: space-around;
+}
+.bar {
+	background-color: #ddd;
+	height: 10px;
+	margin-bottom: 15px;
+}
+.bar span {
+	display: block;
+	height: 10px;
+	background-color: #00c9b7;
+}
+
+.bar-60 { width: 60%; }
+.bar-70 { width: 70%; }
+.bar-75 { width: 75%; }
+.bar-80 { width: 80%; }
+.bar-90 { width: 90%; }
+ .contact {
+ 	background-color: #111;
+ 	color: white;
+ 	padding: 50px;
+ 	text-align: center;
+ }
+ form {
+ 	max-width: 500px;
+ 	margin: auto;
+ }
+ input, textarea {
+ 	width: 100%;
+ 	margin-bottom: 10px;
+ 	padding: 10px;
+ }
+  footer {
+  	background-color: #000;
+  	color: white;
+  	text-align: center;
+  	padding: 15px;
+  }

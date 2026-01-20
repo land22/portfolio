@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Mon potfolio</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+	 <header>
+	 	<div class="logo"> WABO Landry </div>
+	 	<nav>
+	 		<a href="#accueil"> Acceuil </a>
+	 		<a href="#apropos"> A propos </a>
+	 		<a href="#projets"> Projets </a>
+	 		<a href="#competences"> Compétences </a>
+	 		<a href="#contact"> Contact </a>
+	 	</nav>
+	 </header>
+
+	 <section id="accueil" class="hero">
+	 	<div class="hero-text">
+	 		<h1> 
+	 			Je suis <span> Landry</span>, Tuteur chez D-CLIC
+	 		</h1>
+	 		<p>J'enseigne du HTML CSS Javascript !</p>
+	 		<button>Voir mes projets</button>
+	 	</div>
+
+	 	<div class="hero-image">
+	 		<img src="images/developpement-web.jpg" width="400" height="400">
+	 	</div>
+	 	
+	 </section>
+
+	 <section id="apropos" class="section">
+	 	<h2> A propos</h2>
+	 	<div class="apropos-container">
+		 	<div class="apropos-text">
+		 		<p>Lorem ipsum <strong>Landry</strong></p>
+		 		<p>Je suis passionné par <span>le web</span>, et les langage qui les concernent</p>
+		 		<button>Télécharger mon cv</button>
+		 	</div>
+		 	<div class="apropos-image">
+		 		<img src="images/profil.jpg" alt="Photo de profil" id="photoProfil" />
+		 	</div>
+	 	</div>
+	 </section>
+
+	 <section id="projets" class="section">
+	 	<h2>Mes projets</h2>
+	 	<div class="projets-container">
+		 	<div class="projet-card">
+		 		<p>Lorem ipsum dolor sit amet, 
+		 		cillum  id est laborum.</p>
+		 		<small>#HTML #CSS #JS</small>
+		 		<button>Voir</button>
+		 	</div>
+		 	<div class="projet-card">
+		 		<p>Lorem ipsum dolor sit amet, 
+		 		cillum  id est laborum.</p>
+		 		<small>#HTML #Nodejs #Python</small>
+		 		<button>Voir</button>
+		 	</div>
+		 	<div class="projet-card">
+		 		<p>Lorem ipsum dolor sit amet, 
+		 		cillum  id est laborum.</p>
+		 		<small>#HTML #CSS #PHP</small>
+		 		<button>Voir</button>
+		 	</div>
+	 	</div> 	
+	 </section>
+
+	 <section id="competences" class="section">
+	 	<h2>Competences</h2>
+	 	<div class="compentences-container"> 
+	 		<div class="compentence-box">
+	 			<h3>Soft skills</h3>
+	 			<p>Gestion de projet</p>
+	 			<div class="bar"><span class="bar-70"></span></div>
+	 			<p>Algorithme</p>
+	 			<div class="bar"><span class="bar-60"></span></div>
+	 			<p>Adaptabilité</p>
+	 			<div class="bar"><span class="bar-80"></span></div>
+	 		</div>
+	 		<div class="compentence-box">
+	 			<h3>Hard skills</h3>
+	 			<p>HTML</p>
+	 			<div class="bar"><span class="bar-90"></span></div>
+	 			<p>Javascript</p>
+	 			<div class="bar"><span class="bar-70"></span></div>
+	 			<p>CSS</p>
+	 			<div class="bar"><span class="bar-65"></span></div>
+	 		</div>
+
+	 	</div>
+	 	
+	 </section>
+
+	 <section id="contact" class="contact">
+	 	<h2> vous pouvez me contacter</h2>
+	 	<p> je suis disponible pour vous </p>
+
+	 	<form id="contactForm">
+	 		<input type="text" name="prenom" id="prenom" placeholder="Votre prenom">
+	 		<input type="text" name="nom" id="nom" placeholder="Votre nom">
+	 		<input type="text" name="sujet" id="sujet" placeholder="Votre sujet">
+	 		<textarea id="message" placeholder="Votre message">
+	 			
+	 		</textarea>
+	 		<button type="submit">Envoyer</button>
+	 	</form>
+	 	<p id="erreur"></p>
+	 </section>
+ <footer>
+ 	<p>Le site fait avec html css javascript </p>
+ 	<p>Tous droits reservé</p>
+ </footer>
+ <script src="script.js"></script>
+</body>
+</html>
